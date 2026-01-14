@@ -71,5 +71,5 @@ Observations:
 
 ### Clone repository
 ```bash
-git clone https://github.com/your-username/customer-risk-prioritization.git
+git clone https://github.com/Keyshawn4/customer-risk-prioritization.git
 cd customer-risk-prioritization
